@@ -152,7 +152,7 @@ class Wiki:
                 UserWarning,
                 "WARNING: Write-API not enabled, you will not be able to edit",
             )
-        version = re.search("\d\.(\d\d)", self.siteinfo["generator"])
+        version = re.search(r"\d\.(\d\d)", self.siteinfo["generator"])
         if int(version.group(1)) < 13:  # Will this even work on 13?
             warnings.warn(
                 UserWarning,

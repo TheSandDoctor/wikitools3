@@ -316,7 +316,7 @@ for queries requring multiple requests""",
                     error = content["error"]["code"]
                     if error == "maxlag":
                         lagtime = int(
-                            re.search("(\d+) seconds", content["error"]["info"]).group(
+                            re.search(r"(\d+) seconds", content["error"]["info"]).group(
                                 1
                             )
                         )
